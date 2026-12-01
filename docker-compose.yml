@@ -1,0 +1,7 @@
+services:
+  sign-in-oage-login:
+    build: .
+    image: sign-in-oage-login:local
+    ports:
+      - "8115:8000"
+    restart: unless-stopped
